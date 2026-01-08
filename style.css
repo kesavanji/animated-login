@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:linear-gradient(135deg,purple,magenta);
+}
+.container{
+    background-color: white;
+    padding: 20px 30px 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.8);
+    width: 350px;
+}
+form h2{
+    font-size: 35px;
+    margin: 15px;
+    position: relative;
+}
+form h2::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 30%;
+    height: 2px;
+    background-color: magenta;
+}
+.input-box{
+    height: 50px;
+    width: 100%;
+    margin-top: 15px;
+}
+.input-box input{
+    width: 100%;
+    height: 100%;
+    padding-left:15px ;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    transition: .3s;
+    transform-origin: center;
+}
+.input-box input:focus,
+.input-box input:valid{
+    border-bottom: 3px solid magenta;
+}
+.input-box input[type="submit"]{
+    border: none;
+    outline: none;
+    background:linear-gradient(135deg,purple,magenta);
+    border-radius: 30px;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+.input-box input[type="submit"]:hover{
+    letter-spacing: 1px;
+}
+.container p{
+    font-size: 22px;
+    font-weight: 600;
+    margin: 15px 0;
+}
+.social-media{
+    margin-top: 15px;
+}
+.social-media button{
+    width: 100%;
+    height: 50px;
+    margin: 10px 0;
+    font-size: 18px;
+    letter-spacing: 2px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    color: white;
+    transition: .5s;
+}
+.twitter{
+     background:linear-gradient(90deg,rgb(1, 1, 101),blue) ;
+}
+.facebook{
+     background:linear-gradient(90deg,red,orange) ;
+}
+.twitter:hover{
+     background:linear-gradient(-90deg,rgb(1, 1, 101),blue) ;
+
+}
+.facebook:hover{
+    background:linear-gradient(-90deg,red,orange) ;
+}
